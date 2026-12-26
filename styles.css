@@ -1,0 +1,21 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55;color:#17202a;background:#f6f8fa}
+main{max-width:880px;margin:0 auto;padding:24px 18px 48px}
+h1{margin-bottom:4px}
+a{color:#0b5cad}
+.controls{display:flex;flex-wrap:wrap;gap:14px;margin:22px 0}
+.controls label{display:flex;flex-direction:column;gap:5px;font-weight:600;font-size:.92rem;flex:1 1 200px}
+select{padding:10px;font-size:1rem;border:1px solid #b9c4ce;border-radius:8px;background:#fff}
+.card{background:#fff;border:1px solid #dbe2e8;border-radius:12px;padding:20px;margin:16px 0}
+.verdict{font-size:1.35rem;font-weight:700}
+.score{display:inline-block;background:#0b5cad;color:#fff;border-radius:999px;padding:2px 12px;font-size:.95rem;margin-left:8px;vertical-align:middle}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin:16px 0}
+.stat{background:#f0f4f8;border-radius:10px;padding:12px}
+.stat b{display:block;font-size:1.25rem}
+.stat span{font-size:.85rem;color:#44515c}
+ul.packing li{margin:7px 0}
+.why{color:#5a6874;font-size:.92rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid #0b5cad;color:#0b5cad;background:#fff;border-radius:999px;padding:6px 14px;cursor:pointer;font-size:.95rem}
+.chip:hover{background:#e8f1fa}
+footer{color:#5a6874;font-size:.9rem;margin-top:28px}

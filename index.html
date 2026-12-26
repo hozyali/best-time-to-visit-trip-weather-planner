@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trip Weather Planner — honeymoon &amp; trip packing by month</title>
+<meta name="description" content="Pick a destination and month: get a comfort verdict and a packing list from real climate normals for 158 destinations (NASA POWER / Meteostat via WorldWeatherWeb).">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>Trip Weather Planner</h1>
+    <p>Planning a honeymoon or a trip? Pick a destination and month to see
+    what the weather is <em>typically</em> like, how comfortable it will feel,
+    and what to pack. Based on climate normals for 158 destinations from
+    <a href="https://worldweatherweb.com">WorldWeatherWeb</a> (NASA POWER / Meteostat).</p>
+  </header>
+
+  <section class="controls" aria-label="Trip choices">
+    <label>Destination
+      <select id="destination"></select>
+    </label>
+    <label>Month
+      <select id="month"></select>
+    </label>
+    <label>Trip type
+      <select id="tripType">
+        <option value="honeymoon">Honeymoon</option>
+        <option value="city-break">City break</option>
+        <option value="beach">Beach trip</option>
+        <option value="family">Family trip</option>
+      </select>
+    </label>
+  </section>
+
+  <section id="result" aria-live="polite"></section>
+
+  <footer>
+    <p>Climate normals describe typical conditions, not a forecast. Data:
+    WorldWeatherWeb Climate Normals, https://worldweatherweb.com — underlying data NASA POWER and Meteostat, CC BY 4.0.</p>
+    <p>Full month-by-month guides: <a href="https://worldweatherweb.com">https://worldweatherweb.com</a> ·
+    Add a climate widget to your own site:
+    <a href="https://wordpress.org/plugins/worldweatherweb-climate-widget/">WorldWeatherWeb Climate Widget for WordPress</a></p>
+  </footer>
+</main>
+<script src="logic.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
